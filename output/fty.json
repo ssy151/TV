@@ -784,5 +784,12 @@
     }
   ],
   "parses": [],
-  "flags": []
+  "flags": [],
+  "updated_at": "2026-12-20 11:16:29",
+  "source": {
+    "id": "fty",
+    "name": "fty",
+    "url": "https://jijietvbox.lol/tv/fty.json",
+    "cached": false
+  }
 }

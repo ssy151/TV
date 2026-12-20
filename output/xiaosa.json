@@ -1734,5 +1734,12 @@
     "mozai.4gtv.tv",
     "pv.vipwm.cc",
     "static-mozai.4gtv.tv"
-  ]
+  ],
+  "updated_at": "2026-12-20 11:16:29",
+  "source": {
+    "id": "xiaosa",
+    "name": "小撒",
+    "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+    "cached": false
+  }
 }

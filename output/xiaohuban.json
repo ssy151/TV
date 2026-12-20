@@ -1407,5 +1407,12 @@
     "wan.51img1.com",
     "iqiyi.hbuioo.com",
     "vip.ffzyad.com"
-  ]
+  ],
+  "updated_at": "2026-12-20 11:16:29",
+  "source": {
+    "id": "xiaohuban",
+    "name": "小湖伴",
+    "url": "https://jijietvbox.lol/tv/xiaohuban.json",
+    "cached": false
+  }
 }

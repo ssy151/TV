@@ -824,5 +824,12 @@
         "149.112.112.112"
       ]
     }
-  ]
+  ],
+  "updated_at": "2026-12-20 11:16:29",
+  "source": {
+    "id": "jieluntan_cns",
+    "name": "极恶论坛CNS",
+    "url": "https://jijietvbox.lol/jieluntan-cns.json",
+    "cached": false
+  }
 }

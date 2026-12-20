@@ -3915,5 +3915,12 @@
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     }
-  ]
+  ],
+  "updated_at": "2026-12-20 11:16:29",
+  "source": {
+    "id": "laoliubei",
+    "name": "老刘备",
+    "url": "https://raw.liucn.cc/box/m.json",
+    "cached": false
+  }
 }
