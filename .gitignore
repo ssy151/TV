@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地日志与调试脚本
+*.log
+probe_self.py
