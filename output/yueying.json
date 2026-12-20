@@ -3234,11 +3234,66 @@
       "filterable": 0
     },
     {
-      "key": "巨量",
-      "name": "巨量 | 采集",
+      "key": "巨量资源",
+      "name": "巨量资源2┃刺桐",
       "type": 1,
       "api": "https://api.juliang.live/api/provide/vod/",
       "searchable": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "动漫",
+        "综艺",
+        "短剧",
+        "AI制作",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "悬疑片",
+        "惊悚片",
+        "犯罪片",
+        "奇幻片",
+        "战争片",
+        "历史片",
+        "灾难片",
+        "纪录片",
+        "动画片",
+        "家庭片",
+        "西部片",
+        "影视解说",
+        "内地剧",
+        "香港剧",
+        "韩剧",
+        "欧美剧",
+        "记录剧集",
+        "台湾剧",
+        "日剧",
+        "东南亚剧",
+        "其他剧集",
+        "中国动漫",
+        "日本动漫",
+        "欧美动漫",
+        "韩国动漫",
+        "动画电影",
+        "少儿动漫",
+        "漫剧",
+        "大陆综艺",
+        "香港综艺",
+        "台湾综艺",
+        "韩国综艺",
+        "日本综艺",
+        "古装仙侠短剧",
+        "年代穿越短剧",
+        "脑洞悬疑短剧",
+        "现代都市短剧",
+        "女频恋爱短剧",
+        "反转爽剧",
+        "其他短剧",
+        "AI漫剧"
+      ],
       "quickSearch": 1,
       "filterable": 0
     },
@@ -3419,8 +3474,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
       "key": "AppV7 | 咸鱼",
@@ -3486,8 +3541,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
     },
     {
       "key": "csp_SeedHub",
@@ -3654,8 +3709,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -3717,8 +3772,8 @@
       "type": 3,
       "api": "csp_Gz360",
       "ext": "{\"site\":[\"https://sdapi.wjwyms.com\",\"https://apinew.uozvr.com\",\"https://api.w32z7vtd.com\",\"https://apinew.qksov.com\",\"https://apinew.qwepe.com\",\"https://gzapi.45366fut.com\",\"https://gzapi.n55zw7th.com\",\"https://gzapi.tt9butrf.com\",\"https://gzapi.unggfd5u.com\"]}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -3881,8 +3936,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -3944,8 +3999,8 @@
       "quickSearch": 1,
       "ext": "{\"site\":[\"https://pomo.mom\",\"https://pomo4k.mom\",\"https://www.omo1.cc\",\"https://www.omo2.cc\",\"https://www.omo3.cc\"]}",
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
       "filterable": 0
     },
     {
@@ -4114,8 +4169,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -4173,8 +4228,8 @@
       "name": "巴士 • 动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -4341,8 +4396,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -4402,8 +4457,8 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "{\"url\":\"http://v.rbotv.cn\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
     },
     {
       "key": "奈飞中文",
@@ -4566,8 +4621,8 @@
       "changeable": 0,
       "ext": "{\"config\":\"AppV7Zjdr\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -4610,8 +4665,8 @@
       "type": 3,
       "api": "csp_AppV7",
       "ext": "{\"host\":\"http://appp.dsx.ac/ndsx.php\",\"version\":\"4.0.6\",\"version_number\":\"4006\",\"pk_id\":\"com.qdsj.zxt.hzjc\",\"build_time\":\"1790053427039\",\"sign_md5\":\"56a4bb80bd67422e9c5b48f003d445c8\",\"apk_length\":\"59954699\",\"platform\":\"\",\"platform_version\":\"TP1A.220624.014\",\"user_agent\":\"Dart/3.11 (dart:io)\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -4776,8 +4831,8 @@
       "api": "csp_DuanJuAiHaoKanGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -4825,8 +4880,8 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "{\"url\":\"http://103.217.190.91:5566\",\"dataKey\":\"hagYExMdMkeWfemK\",\"dataIv\":\"hagYExMdMkeWfemK\",\"init\":\"initV122\",\"ua\":\"okhttp/3.10.0\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -4989,8 +5044,8 @@
       "api": "csp_DuanJuAiQiMiaoGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -5040,8 +5095,8 @@
       "api": "csp_JianPian",
       "type": 3,
       "ext": "{\"site\":[\"https://www.zxfmj.com\"]}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;35d80c1b3f91166cb3f05209218755db",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -5207,8 +5262,8 @@
       "api": "csp_DuanJuAiXingYaGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -5392,8 +5447,8 @@
       "api": "csp_DuanJuAiWeiGuanGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -5584,8 +5639,8 @@
         "ratio": 1.433
       },
       "ext": "{\"json\":\"https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--47a8ff0e68559a89a9a75b37d09a2b0854dc5a8a/bili001.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
       "key": "率率",
@@ -5778,8 +5833,8 @@
         "ratio": 1.433
       },
       "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/183E562_773_xiqu_20251130182006749newMediaImage.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
       "key": "萌米",
@@ -5968,8 +6023,8 @@
         "ratio": 1.433
       },
       "ext": "{\"json\":\"https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkU9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3083f43a14e6b59f4bfe248478a3a8765b34bfdd/bilisong.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
       "key": "星奇",
@@ -6155,8 +6210,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -6350,8 +6405,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -6543,8 +6598,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -6739,8 +6794,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -6933,8 +6988,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -7126,8 +7181,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -7318,8 +7373,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -7519,8 +7574,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -7717,8 +7772,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -7910,8 +7965,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -8092,8 +8147,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -8270,8 +8325,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -8430,8 +8485,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -8558,8 +8613,8 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://tv.nxog.top/zm/sd?b=tv",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1219/19/eff06d5afce2432eab1838f790ba1195.JPG;md5;8fa693925843e74c72bd54cb8a5a41ee",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1219/19/eff06d5afce2432eab1838f790ba1195.JPG;md5;8fa693925843e74c72bd54cb8a5a41ee",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
       "filterable": 0
     },
     {
@@ -8570,8 +8625,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -8693,8 +8748,8 @@
       "api": "csp_ManJuAiHuoLongGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -8822,8 +8877,8 @@
       "api": "csp_ManJuAiQiMaoGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -8945,8 +9000,8 @@
       "api": "csp_AnimeAiGongHeGuoGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -9052,8 +9107,8 @@
       "api": "csp_AnimeXiFanGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -9160,8 +9215,8 @@
       "api": "csp_AnimeCiYuanChengGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -9271,8 +9326,8 @@
       "api": "csp_AnimeAiMoDuGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -9384,8 +9439,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -9499,8 +9554,8 @@
       "quickSearch": 1,
       "changeable": 0,
       "ext": "{\"embynumber\":0}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -9614,8 +9669,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -9728,8 +9783,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -9841,8 +9896,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -9957,8 +10012,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -10059,8 +10114,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -10159,8 +10214,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -10242,8 +10297,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -10327,8 +10382,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -10411,8 +10466,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -10496,8 +10551,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -10585,8 +10640,8 @@
       "changeable": 0,
       "ext": "{\"config\":\"AppV7Dsx\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -10675,8 +10730,8 @@
       "changeable": 0,
       "ext": "{\"config\":\"AppV7Fz\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -10762,8 +10817,8 @@
       "changeable": 0,
       "ext": "{\"config\":\"AppV7Xyz\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -10849,8 +10904,8 @@
       "changeable": 0,
       "ext": "{\"config\":\"AppV7Mtq\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -10941,8 +10996,8 @@
       "changeable": 0,
       "ext": "{\"config\":\"AppV7Xhr\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11027,8 +11082,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -11112,8 +11167,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -11199,8 +11254,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -11284,8 +11339,8 @@
       "api": "csp_ManJuAiHongGuoGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11369,8 +11424,8 @@
       "api": "csp_ManJuAiXiFanGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11454,8 +11509,8 @@
       "api": "csp_ManJuAiHeMaGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11545,8 +11600,8 @@
         "type": "rect",
         "ratio": 2
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11623,8 +11678,8 @@
         "type": "rect",
         "ratio": 2
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11699,8 +11754,8 @@
         "type": "rect",
         "ratio": 2
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11774,8 +11829,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11854,8 +11909,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11935,8 +11990,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12013,8 +12068,8 @@
       "api": "csp_SportAiKanqiuGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12095,8 +12150,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12176,8 +12231,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12258,8 +12313,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12331,8 +12386,8 @@
       "api": "csp_WebDAVGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12394,8 +12449,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12456,8 +12511,8 @@
       "api": "csp_SoAiHaiYinGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12517,8 +12572,8 @@
       "api": "csp_SoAiPanSooGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12577,8 +12632,8 @@
       "api": "csp_SoAiAiPanSoGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12638,8 +12693,8 @@
       "api": "csp_SoKaKaGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12687,8 +12742,8 @@
       "api": "csp_SoAiQuanPanGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12741,8 +12796,8 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
       "key": "荐片_5",
@@ -12783,7 +12838,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261219】🐮",
+      "name": "🐮【更新日期:20261221】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -12791,8 +12846,8 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
     },
     {
       "key": "狐狸君_2",
@@ -12844,8 +12899,8 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/3C3AB7A_773_ertong_20250828171550247newMediaImage.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -12898,8 +12953,8 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/4A3AA71_773_xiaoxue_20250828171535645newMediaImage.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -12953,8 +13008,8 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/19B1839_773_chuzhong_20250828171521929newMediaImage.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -13009,8 +13064,8 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/345A587_773_gaozhong_20250828171449997newMediaImage.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/19/01afdba81732da873f3cac358cd26262.jpg;md5;27a4dc1c26a0a839ba248264a8e9245e",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "filterable": 0
     },
     {
@@ -15415,7 +15470,7 @@
     {
       "name": "tv",
       "type": 0,
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4c4",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4c5",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
@@ -19139,5 +19194,5 @@
     "m78"
   ],
   "exts": [],
-  "updated_at": "2026-12-20 11:16:29"
+  "updated_at": "2026-12-21 01:59:41"
 }

@@ -171,7 +171,7 @@
       ]
     }
   ],
-  "warningText": "拾光多仓：多仓订阅展开合并（4/15 条子线路成功，合并后 491 站），可直接填进 TVBox / 影视仓 单仓",
+  "warningText": "拾光多仓：多仓订阅展开合并（4/15 条子线路成功，合并后 490 站），可直接填进 TVBox / 影视仓 单仓",
   "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar",
   "sites": [
     {
@@ -5365,16 +5365,6 @@
       "filterable": 0
     },
     {
-      "key": "py_juok3",
-      "name": "剧OK[py]",
-      "type": 3,
-      "api": "https://clun.top/py/juok3.py",
-      "ext": "http://xmbjm.fh4u.org/{}",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "荐片_2",
       "name": "荐片[js]",
       "type": 3,
@@ -7271,7 +7261,7 @@
     "migu"
   ],
   "exts": [],
-  "updated_at": "2026-12-20 11:16:29",
+  "updated_at": "2026-12-21 01:59:41",
   "source": {
     "id": "shiguang",
     "name": "拾光多仓",

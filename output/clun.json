@@ -249,16 +249,6 @@
       "filterable": 0
     },
     {
-      "key": "py_juok3",
-      "name": "剧OK[py]",
-      "type": 3,
-      "api": "https://clun.top/py/juok3.py",
-      "ext": "{}",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "1",
       "name": "--- 1 ---",
       "searchable": 1,
@@ -1890,7 +1880,7 @@
   "wallpaper": "./img/0.jpg",
   "logo": "./img/pg.gif",
   "spider": "https://clun.top/pg.jar",
-  "updated_at": "2026-12-20 11:16:29",
+  "updated_at": "2026-12-21 01:59:41",
   "source": {
     "id": "clun",
     "name": "clun",
