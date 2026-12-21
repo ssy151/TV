@@ -5924,12 +5924,12 @@
     },
     {
       "key": "豆瓣2",
-      "name": "📢万事顺意、喜气洋洋、阖家幸福、岁岁平安！",
+      "name": "📢免费仅限测试用，如有收费,直接找退款！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
       "filterable": 0
     },
     {
@@ -6044,8 +6044,8 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
       "filterable": 0
     },
     {
@@ -13408,8 +13408,8 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
       "filterable": 0
     },
     {
@@ -13420,7 +13420,7 @@
       "api": "csp_Duopan",
       "filterable": 1,
       "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1117/18/45678ed1358a44f98727c98d82eca819.jpg;md5;b18f7557c71aadb6940634372f8be59a",
-      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/woog.nxog.eu.org\"],\"url_key\":\"csp_wogg1\",\"threadinfo\":{\"chunksize\":269,\"threads\":16}}",
+      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/woog.nxog.eu.org\"],\"url_key\":\"csp_wogg1\",\"threadinfo\":{\"chunksize\":278,\"threads\":16}}",
       "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1117/18/45678ed1358a44f98727c98d82eca819.jpg;md5;b18f7557c71aadb6940634372f8be59a",
       "searchable": 1,
       "quickSearch": 1
@@ -13433,7 +13433,7 @@
       "api": "csp_Duopan",
       "filterable": 1,
       "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1117/18/45678ed1358a44f98727c98d82eca819.jpg;md5;b18f7557c71aadb6940634372f8be59a",
-      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/ogkk.nxog.eu.org\"],\"url_key\":\"woog2\",\"threadinfo\":{\"chunksize\":284,\"threads\":16}}",
+      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/ogkk.nxog.eu.org\"],\"url_key\":\"woog2\",\"threadinfo\":{\"chunksize\":221,\"threads\":16}}",
       "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1117/18/45678ed1358a44f98727c98d82eca819.jpg;md5;b18f7557c71aadb6940634372f8be59a",
       "searchable": 1,
       "quickSearch": 1
@@ -13448,8 +13448,8 @@
       "filterable": 1,
       "changeable": 1,
       "ext": "http://ztha.top/TVBox/{\"site\":[\"https:/ogkk.nxog.eu.org\"]}",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0"
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9"
     },
     {
       "key": "夸快2_2",
@@ -13461,8 +13461,8 @@
       "filterable": 1,
       "changeable": 1,
       "ext": "http://ztha.top/TVBox/{\"site\":[\"https:/woog.nxog.eu.org\"]}",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0"
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9"
     },
     {
       "key": "应用商店_3",
@@ -13472,8 +13472,8 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://tv.nxog.top/zm/sd?b=tv",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1220/22/9349e246c4fc4da0aa46a7ad06a0e84a.png;md5;005e697dbca711758ed9f5ea92e1a1e0",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
       "filterable": 0
     },
     {
@@ -15800,8 +15800,8 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "{\"url\":\"http://v.rbotv.cn\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "师兄",
@@ -15809,8 +15809,8 @@
       "type": 3,
       "api": "csp_AppV7",
       "ext": "{\"host\":\"http://appp.dsx.ac/ndsx.php\",\"version\":\"4.0.6\",\"version_number\":\"4006\",\"pk_id\":\"com.qdsj.zxt.hzjc\",\"build_time\":\"1790053427039\",\"sign_md5\":\"56a4bb80bd67422e9c5b48f003d445c8\",\"apk_length\":\"59954699\",\"platform\":\"\",\"platform_version\":\"TP1A.220624.014\",\"user_agent\":\"Dart/3.11 (dart:io)\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -15823,8 +15823,8 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "{\"url\":\"http://103.217.190.91:5566\",\"dataKey\":\"hagYExMdMkeWfemK\",\"dataIv\":\"hagYExMdMkeWfemK\",\"init\":\"initV122\",\"ua\":\"okhttp/3.10.0\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -15839,8 +15839,8 @@
       "changeable": 1,
       "ext": "{\"site\":[\"http://sd.sduc.live\",\"http://go.sduc.store\"]}",
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "指南_2",
@@ -15851,8 +15851,8 @@
       "quickSearch": 1,
       "ext": "{\"site\":[\"https://4kzn.com\"]}",
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "filterable": 0
     },
     {
@@ -15864,8 +15864,8 @@
       "quickSearch": 1,
       "ext": "{\"site\":[\"https://pomo.mom\",\"https://pomo4k.mom\",\"https://www.omo1.cc\",\"https://www.omo2.cc\",\"https://www.omo3.cc\"]}",
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "filterable": 0
     },
     {
@@ -15874,8 +15874,8 @@
       "type": 3,
       "api": "csp_Gz360",
       "ext": "{\"site\":[\"https://sdapi.wjwyms.com\",\"https://apinew.uozvr.com\",\"https://api.w32z7vtd.com\",\"https://apinew.qksov.com\",\"https://apinew.qwepe.com\",\"https://gzapi.45366fut.com\",\"https://gzapi.n55zw7th.com\",\"https://gzapi.tt9butrf.com\",\"https://gzapi.unggfd5u.com\"]}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -15889,16 +15889,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635"
     },
     {
       "key": "巴士动漫_3",
       "name": "巴士 • 动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -15909,8 +15909,8 @@
       "api": "csp_JianPian",
       "type": 3,
       "ext": "{\"site\":[\"https://www.zxfmj.com\"]}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -15939,8 +15939,8 @@
       "style": {
         "type": "list"
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "filterable": 0
     },
     {
@@ -15956,8 +15956,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "filterable": 0
     },
     {
@@ -15973,8 +15973,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "filterable": 0
     },
     {
@@ -15990,8 +15990,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "filterable": 0
     },
     {
@@ -16007,8 +16007,8 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;b6467886886bbef2da3671ba85c72530",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;203eca880ed0453827e4bd1c3d0e8635",
       "filterable": 0
     },
     {
@@ -17872,6 +17872,253 @@
       "quickSearch": 1,
       "filterable": 1,
       "spider": "https://www.cttv.vip/ys/jar/duo.jar"
+    },
+    {
+      "key": "柠檬",
+      "name": "点我可换源",
+      "type": 3,
+      "api": "csp_Nmvod",
+      "playerType": 2,
+      "jar": "https://ncstatic.clewm.net/rsrc/2025/0725/20/318ccef14687421637f5aa0ba1021e33.png;md5;939FFBC2941A28CA533F2653FA4B449E",
+      "ext": "https://www.cttv.vip/ys/json/7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1",
+      "spider": "https://ncstatic.clewm.net/rsrc/2025/0725/20/318ccef14687421637f5aa0ba1021e33.png;md5;939FFBC2941A28CA533F2653FA4B449E",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "name": "热播影视",
+      "key": "Rbys_2",
+      "type": 3,
+      "api": "csp_RbysAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Rbys",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "橘汁影视",
+      "key": "Juzhi",
+      "type": 3,
+      "api": "csp_JuzhiAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Juzhi",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "热播影视",
+      "key": "Rbys_2_2",
+      "type": 3,
+      "api": "csp_RbysAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Rbys",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "杜北影视",
+      "key": "Dubk_2",
+      "type": 3,
+      "api": "csp_DubkAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Dubk",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "瓜子影视",
+      "key": "Guazi_2",
+      "type": 3,
+      "api": "csp_GuaziAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Guazi",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "秋天影视",
+      "key": "NewGrV2_2",
+      "type": 3,
+      "api": "csp_NewGrV2Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/NewGrV2",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "大师兄影视",
+      "key": "AppV7Dsx_2",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Dsx",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "星舰影视",
+      "key": "AppV7Fz_2",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Fz",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "野狼影视",
+      "key": "AppV7Xy_2",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Xy",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "锦绣影视",
+      "key": "AppV7Zjdr_2",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Zjdr",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "珍珠影视",
+      "key": "AppV7Xyz_2",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Xyz",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "如梦影视",
+      "key": "AppV7Xnm_2",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Xnm",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "蓝天影视",
+      "key": "AppV7Mtq_2",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Mtq",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "未来影视",
+      "key": "AppV7Llq_2",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Llq",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "衔石影视",
+      "key": "AppV7Xsz_2",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Xsz",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "星海影视",
+      "key": "AppV7Xhr_2",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/AppV7Xhr",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "厂长影视",
+      "key": "Czzy_2",
+      "type": 3,
+      "api": "csp_CzzyAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Czzy",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
+    },
+    {
+      "name": "LBV影视",
+      "key": "Libvio_2",
+      "type": 3,
+      "api": "csp_LibvioAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "changeable": 1,
+      "ext": "https://www.cttv.vip/ys/json/Libvio",
+      "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
+      "filterable": 0
     },
     {
       "key": "cy_douban",
@@ -20745,7 +20992,7 @@
       "searchable": 1
     },
     {
-      "key": "Guazi_2",
+      "key": "Guazi_3",
       "name": "瓜子|App",
       "type": 3,
       "api": "csp_Guazi",
@@ -25661,5 +25908,5 @@
     "m78"
   ],
   "exts": [],
-  "updated_at": "2026-12-21 01:59:41"
+  "updated_at": "2026-12-21 15:58:23"
 }
