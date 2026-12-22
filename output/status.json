@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 05:54:52",
+  "updated_at": "2026-12-22 16:06:51",
   "repo": "ssy151/TV",
   "sources": [
     {
@@ -153,14 +153,14 @@
     }
   ],
   "merge": {
-    "raw_sites": 2195,
-    "kept_sites": 1683,
-    "dup_sites": 494,
+    "raw_sites": 2194,
+    "kept_sites": 1686,
+    "dup_sites": 490,
     "dropped_local": 10,
     "dropped_empty": 8,
-    "csp_sites": 1598,
+    "csp_sites": 1597,
     "maccms_sites": 576,
     "type4_sites": 3,
-    "sites_with_jar": 1591
+    "sites_with_jar": 1590
   }
 }
