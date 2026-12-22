@@ -5924,12 +5924,12 @@
     },
     {
       "key": "豆瓣2",
-      "name": "📢网络收集勿演示贩卖！严谨用于任何商业用途！",
+      "name": "📢马到成功、一马当先、马跃千山、马踏祥云！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
       "filterable": 0
     },
     {
@@ -6044,8 +6044,8 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
       "filterable": 0
     },
     {
@@ -13408,8 +13408,8 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
       "filterable": 0
     },
     {
@@ -13420,7 +13420,7 @@
       "api": "csp_Duopan",
       "filterable": 1,
       "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1117/18/45678ed1358a44f98727c98d82eca819.jpg;md5;b18f7557c71aadb6940634372f8be59a",
-      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/woog.nxog.eu.org\"],\"url_key\":\"csp_wogg1\",\"threadinfo\":{\"chunksize\":249,\"threads\":16}}",
+      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/woog.nxog.eu.org\"],\"url_key\":\"csp_wogg1\",\"threadinfo\":{\"chunksize\":275,\"threads\":16}}",
       "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1117/18/45678ed1358a44f98727c98d82eca819.jpg;md5;b18f7557c71aadb6940634372f8be59a",
       "searchable": 1,
       "quickSearch": 1
@@ -13433,7 +13433,7 @@
       "api": "csp_Duopan",
       "filterable": 1,
       "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1117/18/45678ed1358a44f98727c98d82eca819.jpg;md5;b18f7557c71aadb6940634372f8be59a",
-      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/ogkk.nxog.eu.org\"],\"url_key\":\"woog2\",\"threadinfo\":{\"chunksize\":228,\"threads\":16}}",
+      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/ogkk.nxog.eu.org\"],\"url_key\":\"woog2\",\"threadinfo\":{\"chunksize\":290,\"threads\":16}}",
       "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1117/18/45678ed1358a44f98727c98d82eca819.jpg;md5;b18f7557c71aadb6940634372f8be59a",
       "searchable": 1,
       "quickSearch": 1
@@ -13448,8 +13448,8 @@
       "filterable": 1,
       "changeable": 1,
       "ext": "http://ztha.top/TVBox/{\"site\":[\"https:/ogkk.nxog.eu.org\"]}",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9"
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485"
     },
     {
       "key": "夸快2_2",
@@ -13461,8 +13461,8 @@
       "filterable": 1,
       "changeable": 1,
       "ext": "http://ztha.top/TVBox/{\"site\":[\"https:/woog.nxog.eu.org\"]}",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9"
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485"
     },
     {
       "key": "应用商店_3",
@@ -13472,8 +13472,8 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://tv.nxog.top/zm/sd?b=tv",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1221/10/1c61fa6a9ea64e4382544ff39c20a1d5.png;md5;424a0446bc9f1c1a3e9a077fee14c4b9",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/7364f16e6ec04f5b983f5ab5a950324a.png;md5;f8b2d1faba0897852899d27b171c2485",
       "filterable": 0
     },
     {
@@ -22364,7 +22364,7 @@
     {
       "name": "tv",
       "type": 0,
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4c6",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4c7",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
@@ -26088,5 +26088,5 @@
     "m78"
   ],
   "exts": [],
-  "updated_at": "2026-12-22 16:04:47"
+  "updated_at": "2026-12-23 04:03:44"
 }
