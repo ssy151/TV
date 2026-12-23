@@ -36,7 +36,7 @@
     "cache.ott.fifalive.itv.cmvideo.cn=cache.ott.fifalive.itv.cmvideo.cn.e.cdn.chinamobile.com",
     "studentlive.migucloud.com=base-v4v6-miguvideo.e.cdn.chinamobile.com"
   ],
-  "warningText": "精选版（兼容 TVBox / 影视仓 / 阅映）：从 1686 个聚合站点中筛出 1188 个影视点播源（采集站 86、网页站 10、jar 影视源 1092），按订阅轮转；已清理不可见字符、ext 字符串化、key 去重",
+  "warningText": "精选版（兼容 TVBox / 影视仓 / 阅映）：从 1687 个聚合站点中筛出 1189 个影视点播源（采集站 86、网页站 10、jar 影视源 1093），按订阅轮转；已清理不可见字符、ext 字符串化、key 去重",
   "spider": "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169",
   "sites": [
     {
@@ -3515,8 +3515,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
       "key": "AppV7 | 咸鱼",
@@ -3750,8 +3750,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -3977,8 +3977,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -4209,8 +4209,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -4438,8 +4438,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -4662,8 +4662,8 @@
       "changeable": 0,
       "ext": "{\"config\":\"AppV7Zjdr\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -4872,8 +4872,8 @@
       "api": "csp_DuanJuAiHaoKanGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -5083,8 +5083,8 @@
       "api": "csp_DuanJuAiQiMiaoGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -5301,8 +5301,8 @@
       "api": "csp_DuanJuAiXingYaGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -5499,8 +5499,8 @@
       "api": "csp_DuanJuAiWeiGuanGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -5703,8 +5703,8 @@
         "ratio": 1.433
       },
       "ext": "{\"json\":\"https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkE9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--47a8ff0e68559a89a9a75b37d09a2b0854dc5a8a/bili001.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
       "key": "率率",
@@ -5897,8 +5897,8 @@
         "ratio": 1.433
       },
       "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/183E562_773_xiqu_20251130182006749newMediaImage.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
       "key": "萌米",
@@ -6087,8 +6087,8 @@
         "ratio": 1.433
       },
       "ext": "{\"json\":\"https://support-chat.rongcloud.cn/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBYkU9IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--3083f43a14e6b59f4bfe248478a3a8765b34bfdd/bilisong.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
       "key": "星奇",
@@ -6274,8 +6274,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -6469,8 +6469,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -6662,8 +6662,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -6858,8 +6858,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -7052,8 +7052,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -7245,8 +7245,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -7437,8 +7437,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -7638,8 +7638,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -7836,8 +7836,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -8029,8 +8029,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -8211,8 +8211,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -8389,8 +8389,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -8549,8 +8549,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -8677,8 +8677,8 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://tv.nxog.top/zm/sd?b=tv",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/a9de87c3c49245b78c73df0624af60e4.png;md5;ec32183ce62ff4e7125dcc6de8d29f00",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1222/23/a9de87c3c49245b78c73df0624af60e4.png;md5;ec32183ce62ff4e7125dcc6de8d29f00",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1223/21/b07d83adf41d4d4b95d58bf7a177c603.png;md5;f8b2d1faba0897852899d27b171c2485",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1223/21/b07d83adf41d4d4b95d58bf7a177c603.png;md5;f8b2d1faba0897852899d27b171c2485",
       "filterable": 0
     },
     {
@@ -8689,8 +8689,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -8812,8 +8812,8 @@
       "api": "csp_ManJuAiHuoLongGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -8941,8 +8941,8 @@
       "api": "csp_ManJuAiQiMaoGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -9064,8 +9064,8 @@
       "api": "csp_AnimeAiGongHeGuoGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -9165,14 +9165,14 @@
       "filterable": 0
     },
     {
-      "key": "AnimeXiFan",
-      "name": "🤡稀饭┃动漫🤡",
+      "key": "AnimeVivyTV",
+      "name": "🤡微微┃动漫🤡",
       "type": 3,
-      "api": "csp_AnimeXiFanGuard",
+      "api": "csp_AnimeVivyTVGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -9273,14 +9273,14 @@
       "filterable": 0
     },
     {
-      "key": "AnimeCiYuanCheng",
-      "name": "🤡次元┃动漫🤡",
+      "key": "AnimeXiFan",
+      "name": "🤡稀饭┃动漫🤡",
       "type": 3,
-      "api": "csp_AnimeCiYuanChengGuard",
+      "api": "csp_AnimeXiFanGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -9384,14 +9384,14 @@
       "jar": "https://jihulab.com/clear1/yingmi/-/raw/main/jar/fan.jar"
     },
     {
-      "key": "AnimeAiMoDu",
-      "name": "🤡魔都┃动漫🤡",
+      "key": "AnimeCiYuanCheng",
+      "name": "🤡次元┃动漫🤡",
       "type": 3,
-      "api": "csp_AnimeAiMoDuGuard",
+      "api": "csp_AnimeCiYuanChengGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -9496,15 +9496,15 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "Emby",
-      "name": "💓Emby┃4K💓",
+      "key": "AnimeAiMoDu",
+      "name": "🤡魔都┃动漫🤡",
       "type": 3,
-      "api": "csp_EmbyGuard",
+      "api": "csp_AnimeAiMoDuGuard",
       "searchable": 1,
-      "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -9610,16 +9610,15 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "Emby001",
-      "name": "💓Emby001┃4K💓",
+      "key": "Emby",
+      "name": "💓Emby┃4K💓",
       "type": 3,
-      "api": "csp_EmbyDiyGuard",
+      "api": "csp_EmbyGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "ext": "{\"embynumber\":0}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -9726,15 +9725,16 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "WexAiGuaZi",
-      "name": "💥瓜子┃秒播💥",
+      "key": "Emby001",
+      "name": "💓Emby001┃4K💓",
       "type": 3,
-      "api": "csp_WexAiGuaZiGuard",
+      "api": "csp_EmbyDiyGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "ext": "{\"embynumber\":0}",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -9840,15 +9840,15 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "WexAiGuLu",
-      "name": "💥咕噜┃秒播💥",
+      "key": "WexAiGuaZi",
+      "name": "💥瓜子┃秒播💥",
       "type": 3,
-      "api": "csp_WexAiGuLuGuard",
+      "api": "csp_WexAiGuaZiGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -9953,15 +9953,15 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "WexAiDuBoKu",
-      "name": "💥独播┃秒播💥",
+      "key": "WexAiGuLu",
+      "name": "💥咕噜┃秒播💥",
       "type": 3,
-      "api": "csp_WexAiDuBoKuGuard",
+      "api": "csp_WexAiGuLuGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -10069,15 +10069,15 @@
       "filterable": 0
     },
     {
-      "key": "WexAiYueYue",
-      "name": "💥闪电┃秒播💥",
+      "key": "WexAiDuBoKu",
+      "name": "💥独播┃秒播💥",
       "type": 3,
-      "api": "csp_WexAiYueYueGuard",
+      "api": "csp_WexAiDuBoKuGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -10171,15 +10171,15 @@
       "filterable": 0
     },
     {
-      "key": "WexAiWenCai",
-      "name": "💥文才┃秒播💥",
+      "key": "WexAiYueYue",
+      "name": "💥闪电┃秒播💥",
       "type": 3,
-      "api": "csp_WexAiWenCaiGuard",
+      "api": "csp_WexAiYueYueGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -10271,15 +10271,15 @@
       "filterable": 0
     },
     {
-      "key": "WexFengYe4K",
-      "name": "💥小枫┃秒播💥",
+      "key": "WexAiWenCai",
+      "name": "💥文才┃秒播💥",
       "type": 3,
-      "api": "csp_WexFengYe4KGuard",
+      "api": "csp_WexAiWenCaiGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -10354,15 +10354,15 @@
       "filterable": 0
     },
     {
-      "key": "賤賤",
-      "name": "💥贱片┃秒播💥",
+      "key": "WexFengYe4K",
+      "name": "💥小枫┃秒播💥",
       "type": 3,
-      "api": "csp_WexAiJianPianGuard",
+      "api": "csp_WexFengYe4KGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -10439,15 +10439,15 @@
       "filterable": 0
     },
     {
-      "key": "WexAiPingGuo",
-      "name": "💥苹果┃秒播💥",
+      "key": "賤賤",
+      "name": "💥贱片┃秒播💥",
       "type": 3,
-      "api": "csp_WexAiPingGuoGuard",
+      "api": "csp_WexAiJianPianGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -10523,15 +10523,15 @@
       "filterable": 0
     },
     {
-      "key": "WexAiJuZhi",
-      "name": "💥橘汁┃秒播💥",
+      "key": "WexAiPingGuo",
+      "name": "💥苹果┃秒播💥",
       "type": 3,
-      "api": "csp_WexAiJuZhiGuard",
+      "api": "csp_WexAiPingGuoGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -10608,15 +10608,15 @@
       "filterable": 0
     },
     {
-      "key": "下饭",
-      "name": "💥下饭┃秒播💥",
+      "key": "WexAiJuZhi",
+      "name": "💥橘汁┃秒播💥",
       "type": 3,
-      "api": "csp_WexAiJuXiaFanGuard",
+      "api": "csp_WexAiJuZhiGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -10696,17 +10696,15 @@
       "filterable": 0
     },
     {
-      "key": "AppV7 | 大师兄",
-      "name": "💥师兄┃秒播💥",
+      "key": "下饭",
+      "name": "💥下饭┃秒播💥",
       "type": 3,
-      "api": "csp_WexAppV7Guard",
+      "api": "csp_WexAiJuXiaFanGuard",
       "searchable": 1,
-      "changeable": 0,
-      "ext": "{\"config\":\"AppV7Dsx\",\"proxyImg\":false}",
-      "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
+      "changeable": 0,
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -10786,16 +10784,16 @@
       "filterable": 0
     },
     {
-      "key": "AppV7 | 粉猪追剧",
-      "name": "💥粉猪┃秒播💥",
+      "key": "AppV7 | 大师兄",
+      "name": "💥师兄┃秒播💥",
       "type": 3,
       "api": "csp_WexAppV7Guard",
       "searchable": 1,
       "changeable": 0,
-      "ext": "{\"config\":\"AppV7Fz\",\"proxyImg\":false}",
+      "ext": "{\"config\":\"AppV7Dsx\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -10873,16 +10871,16 @@
       "filterable": 0
     },
     {
-      "key": "AppV7 | 小柚子",
-      "name": "💥柚子┃秒播💥",
+      "key": "AppV7 | 粉猪追剧",
+      "name": "💥粉猪┃秒播💥",
       "type": 3,
       "api": "csp_WexAppV7Guard",
       "searchable": 1,
       "changeable": 0,
-      "ext": "{\"config\":\"AppV7Xyz\",\"proxyImg\":false}",
+      "ext": "{\"config\":\"AppV7Fz\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -10961,16 +10959,16 @@
       "filterable": 0
     },
     {
-      "key": "AppV7 | 蒙太奇",
-      "name": "💥太奇┃秒播💥",
+      "key": "AppV7 | 小柚子",
+      "name": "💥柚子┃秒播💥",
       "type": 3,
       "api": "csp_WexAppV7Guard",
       "searchable": 1,
       "changeable": 0,
-      "ext": "{\"config\":\"AppV7Mtq\",\"proxyImg\":false}",
+      "ext": "{\"config\":\"AppV7Xyz\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11054,16 +11052,16 @@
       "filterable": 0
     },
     {
-      "key": "AppV7 | 小黄人",
-      "name": "💥黄人┃秒播💥",
+      "key": "AppV7 | 蒙太奇",
+      "name": "💥太奇┃秒播💥",
       "type": 3,
       "api": "csp_WexAppV7Guard",
       "searchable": 1,
       "changeable": 0,
-      "ext": "{\"config\":\"AppV7Xhr\",\"proxyImg\":false}",
+      "ext": "{\"config\":\"AppV7Mtq\",\"proxyImg\":false}",
       "timeout": 120,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11142,15 +11140,17 @@
       "filterable": 0
     },
     {
-      "key": "WexAiReBo",
-      "name": "💥热播┃秒播💥",
+      "key": "AppV7 | 小黄人",
+      "name": "💥黄人┃秒播💥",
       "type": 3,
-      "api": "csp_WexAiReBoGuard",
+      "api": "csp_WexAppV7Guard",
       "searchable": 1,
-      "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "ext": "{\"config\":\"AppV7Xhr\",\"proxyImg\":false}",
+      "timeout": 120,
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -11228,15 +11228,15 @@
       "filterable": 0
     },
     {
-      "key": "WexAiBoBo",
-      "name": "🎇伯伯┃秒播🎇",
+      "key": "WexAiReBo",
+      "name": "💥热播┃秒播💥",
       "type": 3,
-      "api": "csp_WexAiBoBoGuard",
+      "api": "csp_WexAiReBoGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -11316,15 +11316,15 @@
       "filterable": 0
     },
     {
-      "key": "WexAiIkanBot",
-      "name": "🎇爱看┃采集🎇",
+      "key": "WexAiBoBo",
+      "name": "🎇伯伯┃秒播🎇",
       "type": 3,
-      "api": "csp_WexAiIkanBotGuard",
+      "api": "csp_WexAiBoBoGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -11403,15 +11403,15 @@
       "filterable": 0
     },
     {
-      "key": "ManJuAiHongGuo",
-      "name": "🍉漫短┃小红🍉",
+      "key": "WexAiIkanBot",
+      "name": "🎇爱看┃采集🎇",
       "type": 3,
-      "api": "csp_ManJuAiHongGuoGuard",
+      "api": "csp_WexAiIkanBotGuard",
       "searchable": 1,
-      "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
       "quickSearch": 1,
+      "changeable": 0,
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -11489,14 +11489,14 @@
       "filterable": 0
     },
     {
-      "key": "ManJuAiXiFan",
-      "name": "🍉漫短┃小喜🍉",
+      "key": "ManJuAiHongGuo",
+      "name": "🍉漫短┃小红🍉",
       "type": 3,
-      "api": "csp_ManJuAiXiFanGuard",
+      "api": "csp_ManJuAiHongGuoGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11575,14 +11575,14 @@
       "filterable": 0
     },
     {
-      "key": "ManJuAiHeMa",
-      "name": "🍉漫短┃小马🍉",
+      "key": "ManJuAiXiFan",
+      "name": "🍉漫短┃小喜🍉",
       "type": 3,
-      "api": "csp_ManJuAiHeMaGuard",
+      "api": "csp_ManJuAiXiFanGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11663,18 +11663,14 @@
       "filterable": 0
     },
     {
-      "key": "ChildrenAiBaoBao",
-      "name": "👼宝宝┃儿歌👼",
+      "key": "ManJuAiHeMa",
+      "name": "🍉漫短┃小马🍉",
       "type": 3,
-      "api": "csp_ChildrenAiBaoBaoGuard",
+      "api": "csp_ManJuAiHeMaGuard",
       "searchable": 1,
       "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 2
-      },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11742,18 +11738,18 @@
       "filterable": 0
     },
     {
-      "key": "ChildrenAiBeiWa",
-      "name": "👼贝贝┃儿歌👼",
+      "key": "ChildrenAiBaoBao",
+      "name": "👼宝宝┃儿歌👼",
       "type": 3,
-      "api": "csp_ChildrenAiBeiWaGuard",
+      "api": "csp_ChildrenAiBaoBaoGuard",
       "searchable": 1,
       "changeable": 0,
       "style": {
         "type": "rect",
         "ratio": 2
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11819,18 +11815,18 @@
       "filterable": 0
     },
     {
-      "key": "ChildrenAiTuTu",
-      "name": "👼兔兔┃儿歌👼",
+      "key": "ChildrenAiBeiWa",
+      "name": "👼贝贝┃儿歌👼",
       "type": 3,
-      "api": "csp_ChildrenAiTuTuGuard",
+      "api": "csp_ChildrenAiBeiWaGuard",
       "searchable": 1,
       "changeable": 0,
       "style": {
         "type": "rect",
         "ratio": 2
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11896,17 +11892,18 @@
       "filterable": 0
     },
     {
-      "key": "SportAiFeiQiu",
-      "name": "🌐飞球┃体育🌐",
+      "key": "ChildrenAiTuTu",
+      "name": "👼兔兔┃儿歌👼",
       "type": 3,
-      "api": "csp_SportAiFeiQiuGuard",
+      "api": "csp_ChildrenAiTuTuGuard",
       "searchable": 1,
       "changeable": 0,
       "style": {
-        "type": "list"
+        "type": "rect",
+        "ratio": 2
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -11977,17 +11974,17 @@
       "filterable": 0
     },
     {
-      "key": "SportAiGuaZi",
-      "name": "🌐瓜子┃体育🌐",
+      "key": "SportAiFeiQiu",
+      "name": "🌐飞球┃体育🌐",
       "type": 3,
-      "api": "csp_SportAiGuaZiGuard",
+      "api": "csp_SportAiFeiQiuGuard",
       "searchable": 1,
       "changeable": 0,
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12059,17 +12056,17 @@
       "filterable": 0
     },
     {
-      "key": "SportAiKanQiuTong",
-      "name": "🌐球通┃体育🌐",
+      "key": "SportAiGuaZi",
+      "name": "🌐瓜子┃体育🌐",
       "type": 3,
-      "api": "csp_SportAiKanQiuTongGuard",
+      "api": "csp_SportAiGuaZiGuard",
       "searchable": 1,
       "changeable": 0,
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12141,14 +12138,17 @@
       "filterable": 0
     },
     {
-      "key": "SportAiKanqiu",
-      "name": "🌐八八┃体育🌐",
+      "key": "SportAiKanQiuTong",
+      "name": "🌐球通┃体育🌐",
       "type": 3,
-      "api": "csp_SportAiKanqiuGuard",
+      "api": "csp_SportAiKanQiuTongGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "style": {
+        "type": "list"
+      },
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12220,17 +12220,14 @@
       "filterable": 0
     },
     {
-      "key": "SportAiKaFei",
-      "name": "🌐咖啡┃体育🌐",
+      "key": "SportAiKanqiu",
+      "name": "🌐八八┃体育🌐",
       "type": 3,
-      "api": "csp_SportAiKaFeiGuard",
+      "api": "csp_SportAiKanqiuGuard",
       "searchable": 1,
       "changeable": 0,
-      "style": {
-        "type": "list"
-      },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12302,17 +12299,17 @@
       "filterable": 0
     },
     {
-      "key": "SportAiWwe",
-      "name": "🌐WWE┃体育🌐",
+      "key": "SportAiKaFei",
+      "name": "🌐咖啡┃体育🌐",
       "type": 3,
-      "api": "csp_SportAiWweGuard",
+      "api": "csp_SportAiKaFeiGuard",
       "searchable": 1,
       "changeable": 0,
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12383,18 +12380,17 @@
       "filterable": 0
     },
     {
-      "key": "FakeAi115Share",
-      "name": "💓115┃分享💓‍",
+      "key": "SportAiWwe",
+      "name": "🌐WWE┃体育🌐",
       "type": 3,
-      "api": "csp_FakeAi115ShareGuard",
+      "api": "csp_SportAiWweGuard",
       "searchable": 1,
       "changeable": 0,
-      "timeout": 50,
       "style": {
         "type": "list"
       },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12460,14 +12456,18 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "webdav",
-      "name": "👁️WebDav┃DIY👁️",
+      "key": "FakeAi115Share",
+      "name": "💓115┃分享💓‍",
       "type": 3,
-      "api": "csp_WebDAVGuard",
+      "api": "csp_FakeAi115ShareGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "timeout": 50,
+      "style": {
+        "type": "list"
+      },
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12520,17 +12520,14 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "DiyVod",
-      "name": "👁Vod┃DIY👁️",
+      "key": "webdav",
+      "name": "👁️WebDav┃DIY👁️",
       "type": 3,
-      "api": "csp_DiyVodGuard",
+      "api": "csp_WebDAVGuard",
       "searchable": 1,
       "changeable": 0,
-      "style": {
-        "type": "list"
-      },
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12585,14 +12582,17 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "SoAiHaiYin",
-      "name": "🎠盘搜┃综合🎠",
+      "key": "DiyVod",
+      "name": "👁Vod┃DIY👁️",
       "type": 3,
-      "api": "csp_SoAiHaiYinGuard",
+      "api": "csp_DiyVodGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "style": {
+        "type": "list"
+      },
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12646,14 +12646,14 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "SoAiPanSoo",
-      "name": "🎠九七┃综合🎠",
+      "key": "SoAiHaiYin",
+      "name": "🎠盘搜┃综合🎠",
       "type": 3,
-      "api": "csp_SoAiPanSooGuard",
+      "api": "csp_SoAiHaiYinGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12706,14 +12706,14 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "SoAiAiPanSo",
-      "name": "🎠爱盘┃综合🎠",
+      "key": "SoAiPanSoo",
+      "name": "🎠九七┃综合🎠",
       "type": 3,
-      "api": "csp_SoAiAiPanSoGuard",
+      "api": "csp_SoAiPanSooGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12767,14 +12767,14 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "SoKaKa",
-      "name": "🎠卡卡┃综合🎠",
+      "key": "SoAiAiPanSo",
+      "name": "🎠爱盘┃综合🎠",
       "type": 3,
-      "api": "csp_SoKaKaGuard",
+      "api": "csp_SoAiAiPanSoGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12828,14 +12828,14 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "SoAiQuanPanGuard",
-      "name": "🎠全盘┃综合🎠",
+      "key": "SoKaKa",
+      "name": "🎠卡卡┃综合🎠",
       "type": 3,
-      "api": "csp_SoAiQuanPanGuard",
+      "api": "csp_SoKaKaGuard",
       "searchable": 1,
       "changeable": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -12891,17 +12891,16 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "Douban",
-      "name": "🐮【免费分享】🐮",
+      "key": "SoAiQuanPanGuard",
+      "name": "🎠全盘┃综合🎠",
       "type": 3,
-      "api": "csp_NewDouBanGuard",
-      "indexs": 1,
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+      "api": "csp_SoAiQuanPanGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "quickSearch": 1,
+      "filterable": 0
     },
     {
       "key": "cy_luoxue",
@@ -12953,8 +12952,8 @@
       "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
     },
     {
-      "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261221】🐮",
+      "key": "Douban",
+      "name": "🐮【免费分享】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -12962,8 +12961,8 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
       "key": "cy_nfgc",
@@ -13015,21 +13014,17 @@
       "jar": "https://jiekou.netlify.app/svip.jar"
     },
     {
-      "key": "少儿教育_4",
-      "name": "📚少儿┃教育📚",
+      "key": "Doubanaaaa",
+      "name": "🐮【更新日期:20261224】🐮",
       "type": 3,
-      "api": "csp_BiliGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
+      "api": "csp_NewDouBanGuard",
+      "indexs": 1,
       "searchable": 0,
       "quickSearch": 0,
-      "changeable": 0,
-      "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/3C3AB7A_773_ertong_20250828171550247newMediaImage.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "filterable": 0
+      "filterable": 0,
+      "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227"
     },
     {
       "key": "cy_qiwei",
@@ -13081,8 +13076,8 @@
       "jar": "https://jiekou.netlify.app/svip.jar"
     },
     {
-      "key": "小学课堂_4",
-      "name": "📚小学┃课堂📚",
+      "key": "少儿教育_4",
+      "name": "📚少儿┃教育📚",
       "type": 3,
       "api": "csp_BiliGuard",
       "style": {
@@ -13092,9 +13087,9 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/4A3AA71_773_xiaoxue_20250828171535645newMediaImage.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/3C3AB7A_773_ertong_20250828171550247newMediaImage.txt\"}",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -13148,8 +13143,8 @@
       "jar": "https://jiekou.netlify.app/svip.jar"
     },
     {
-      "key": "初中课堂_4",
-      "name": "📚初中┃课堂📚",
+      "key": "小学课堂_4",
+      "name": "📚小学┃课堂📚",
       "type": 3,
       "api": "csp_BiliGuard",
       "style": {
@@ -13159,9 +13154,9 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/19B1839_773_chuzhong_20250828171521929newMediaImage.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/4A3AA71_773_xiaoxue_20250828171535645newMediaImage.txt\"}",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -13216,8 +13211,8 @@
       "filterable": 0
     },
     {
-      "key": "高中教育_4",
-      "name": "📚高中┃课堂📚",
+      "key": "初中课堂_4",
+      "name": "📚初中┃课堂📚",
       "type": 3,
       "api": "csp_BiliGuard",
       "style": {
@@ -13227,9 +13222,9 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/345A587_773_gaozhong_20250828171449997newMediaImage.txt\"}",
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
-      "jar": "http://oss4liview.moji.com/thd_file/2026/12/21/57382087446faf222ef9918d16378baa.jpg;md5;d972360452f7c9599f9d5a2f4fa6471f",
+      "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/19B1839_773_chuzhong_20250828171521929newMediaImage.txt\"}",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -13283,6 +13278,23 @@
       "jar": "https://jiekou.netlify.app/svip.jar",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "高中教育_4",
+      "name": "📚高中┃课堂📚",
+      "type": 3,
+      "api": "csp_BiliGuard",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "{\"json\":\"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaImage/345A587_773_gaozhong_20250828171449997newMediaImage.txt\"}",
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
+      "jar": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg;md5;d9a7b9f8074eb7fac55ac64a5f045227",
       "filterable": 0
     },
     {
@@ -15845,7 +15857,7 @@
     {
       "name": "tv",
       "type": 0,
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4c7",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4c8",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
@@ -19569,5 +19581,5 @@
     "m78"
   ],
   "exts": [],
-  "updated_at": "2026-12-23 15:56:57"
+  "updated_at": "2026-12-24 03:43:51"
 }
