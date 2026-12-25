@@ -3582,8 +3582,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3"
     },
     {
       "key": "csp_SeedHub",
@@ -3816,8 +3816,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "{\"host\":\"https://dduotv.com\",\"id\":\"WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2\",\"dev\":\"com.web.player\",\"sk\":\"WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1\",\"x_client\":\"8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a\",\"web-sign\":\"ddtvf65f3a83d8d9ad6f\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3"
     },
     {
       "key": "七新",
@@ -4037,8 +4037,8 @@
       "type": 3,
       "api": "csp_Gz360",
       "ext": "{\"site\":[\"https://sdapi.wjwyms.com\",\"https://apinew.uozvr.com\",\"https://api.w32z7vtd.com\",\"https://apinew.qksov.com\",\"https://apinew.qwepe.com\",\"https://gzapi.45366fut.com\",\"https://gzapi.n55zw7th.com\",\"https://gzapi.tt9butrf.com\",\"https://gzapi.unggfd5u.com\"]}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -4272,8 +4272,8 @@
       "quickSearch": 1,
       "ext": "{\"site\":[\"https://www.hdmoli.com\",\"https://www.hdmoli.pro\"]}",
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
       "filterable": 0
     },
     {
@@ -4499,8 +4499,8 @@
       "quickSearch": 1,
       "ext": "{\"site\":[\"https://pomo.mom\",\"https://pomo4k.mom\",\"https://www.omo1.cc\",\"https://www.omo2.cc\",\"https://www.omo3.cc\"]}",
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
       "filterable": 0
     },
     {
@@ -4707,8 +4707,8 @@
       "name": "巴士 • 动漫",
       "type": 3,
       "api": "csp_AnimeBashi",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -4923,8 +4923,8 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "{\"url\":\"http://v.rbotv.cn\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3"
     },
     {
       "key": "玩我哥哥",
@@ -5138,8 +5138,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3"
     },
     {
       "key": "玩偶哥哥",
@@ -5352,8 +5352,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3"
     },
     {
       "key": "玩偶运输车",
@@ -5546,8 +5546,8 @@
       "type": 3,
       "api": "csp_AppV7",
       "ext": "{\"host\":\"http://appp.dsx.ac/ndsx.php\",\"version\":\"4.0.6\",\"version_number\":\"4006\",\"pk_id\":\"com.qdsj.zxt.hzjc\",\"build_time\":\"1790053427039\",\"sign_md5\":\"56a4bb80bd67422e9c5b48f003d445c8\",\"apk_length\":\"59954699\",\"platform\":\"\",\"platform_version\":\"TP1A.220624.014\",\"user_agent\":\"Dart/3.11 (dart:io)\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -5752,8 +5752,8 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "{\"site\":\"https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt\",\"dataKey\":\"URTv126FWgep6QQy\",\"dataIv\":\"URTv126FWgep6QQy\",\"init\":\"initV122\",\"ua\":\"okhttp/3.10.0\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -5957,8 +5957,8 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "{\"site\":\"https://ys.vidz.asia/yz.txt\",\"dataKey\":\"29f93259f461f29c\",\"dataIv\":\"29f93259f461f29c\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -6162,8 +6162,8 @@
       "api": "csp_JianPian",
       "type": 3,
       "ext": "{\"site\":[\"https://www.zxfmj.com\"]}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;979a0f38641dc90f27fcb0f1209cf025",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;93329a25dc76e1485e1f97ca740c8ac3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -8714,8 +8714,8 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://tv.nxog.top/zm/sd?b=tv",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/f404ea997feb47e4bcf87ed03d78d7c3.png;md5;8a167bbc3942069b690d0fdb5e8bcb4b",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/f404ea997feb47e4bcf87ed03d78d7c3.png;md5;8a167bbc3942069b690d0fdb5e8bcb4b",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png;md5;3e8db7385138a1886072f9fb90f594a9",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png;md5;3e8db7385138a1886072f9fb90f594a9",
       "filterable": 0
     },
     {
@@ -19618,5 +19618,5 @@
     "m78"
   ],
   "exts": [],
-  "updated_at": "2026-12-25 03:42:10"
+  "updated_at": "2026-12-25 16:14:07"
 }
