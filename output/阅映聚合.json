@@ -8714,8 +8714,8 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://tv.nxog.top/zm/sd?b=tv",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png;md5;3e8db7385138a1886072f9fb90f594a9",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png;md5;3e8db7385138a1886072f9fb90f594a9",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/f404ea997feb47e4bcf87ed03d78d7c3.png;md5;8a167bbc3942069b690d0fdb5e8bcb4b",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/f404ea997feb47e4bcf87ed03d78d7c3.png;md5;8a167bbc3942069b690d0fdb5e8bcb4b",
       "filterable": 0
     },
     {
@@ -15894,7 +15894,7 @@
     {
       "name": "tv",
       "type": 0,
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4ca",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4cb",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
@@ -19617,5 +19617,5 @@
     "m78"
   ],
   "exts": [],
-  "updated_at": "2026-12-26 15:53:19"
+  "updated_at": "2026-12-27 02:30:04"
 }
