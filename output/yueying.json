@@ -15810,7 +15810,7 @@
     {
       "name": "tv",
       "type": 0,
-      "url": "https://tv.nxog.top/m/tv/没了?ou=4cc",
+      "url": "https://tv.nxog.top/m/tv/没了?ou=4cd",
       "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
       "playerType": 2,
       "timeout": 10
@@ -19432,5 +19432,5 @@
     "m78"
   ],
   "exts": [],
-  "updated_at": "2026-12-28 16:54:35"
+  "updated_at": "2026-12-29 07:33:25"
 }
