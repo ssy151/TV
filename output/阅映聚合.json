@@ -8737,8 +8737,8 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://tv.nxog.top/zm/sd?b=tv",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1227/19/417ca11fec73467f87b2df22736f8ca5.png;md5;0c5a172cb97ecc1b8a92a3c68d7ed909",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1227/19/417ca11fec73467f87b2df22736f8ca5.png;md5;0c5a172cb97ecc1b8a92a3c68d7ed909",
+      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1227/19/a6071574fef348e9bad9ec271ba70163.png;md5;11842f36646b6009f1d4c3f5ebe62eb6",
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1227/19/a6071574fef348e9bad9ec271ba70163.png;md5;11842f36646b6009f1d4c3f5ebe62eb6",
       "filterable": 0
     },
     {
@@ -19432,5 +19432,5 @@
     "m78"
   ],
   "exts": [],
-  "updated_at": "2026-12-28 02:37:38"
+  "updated_at": "2026-12-28 16:54:35"
 }
