@@ -721,12 +721,12 @@
     },
     {
       "key": "豆瓣2",
-      "name": "📢马到成功、一马当先、马跃千山、马踏祥云！",
+      "name": "📢万事顺意、喜气洋洋、阖家幸福、岁岁平安！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
       "filterable": 0
     },
     {
@@ -735,18 +735,18 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
       "filterable": 0
     },
     {
       "key": "config",
       "name": "接口失效",
       "type": 3,
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/98e3f45ec3aa41cca30f80cb8bcafb2d.png;md5;026564073b1e1049ba0400f7e0afcf2c",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/ogzip.jpg;md5;1099425fce70d282c43f0be3e6850896",
       "api": "csp_Config",
       "searchable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/98e3f45ec3aa41cca30f80cb8bcafb2d.png;md5;026564073b1e1049ba0400f7e0afcf2c",
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/ogzip.jpg;md5;1099425fce70d282c43f0be3e6850896",
       "filterable": 0
     },
     {
@@ -760,8 +760,8 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
       "filterable": 0
     },
     {
@@ -771,9 +771,9 @@
       "changeable": 0,
       "api": "csp_Duopan",
       "filterable": 1,
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/98e3f45ec3aa41cca30f80cb8bcafb2d.png;md5;026564073b1e1049ba0400f7e0afcf2c",
-      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/woog.nxog.eu.org\"],\"url_key\":\"csp_wogg1\",\"threadinfo\":{\"chunksize\":200,\"threads\":16}}",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/98e3f45ec3aa41cca30f80cb8bcafb2d.png;md5;026564073b1e1049ba0400f7e0afcf2c",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/ogzip.jpg;md5;1099425fce70d282c43f0be3e6850896",
+      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/woog.nxog.eu.org\"],\"url_key\":\"csp_wogg1\",\"threadinfo\":{\"chunksize\":218,\"threads\":16}}",
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/ogzip.jpg;md5;1099425fce70d282c43f0be3e6850896",
       "searchable": 1,
       "quickSearch": 1
     },
@@ -784,9 +784,9 @@
       "changeable": 0,
       "api": "csp_Duopan",
       "filterable": 1,
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/98e3f45ec3aa41cca30f80cb8bcafb2d.png;md5;026564073b1e1049ba0400f7e0afcf2c",
-      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/ogkk.nxog.eu.org\"],\"url_key\":\"woog2\",\"threadinfo\":{\"chunksize\":219,\"threads\":16}}",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/98e3f45ec3aa41cca30f80cb8bcafb2d.png;md5;026564073b1e1049ba0400f7e0afcf2c",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/ogzip.jpg;md5;1099425fce70d282c43f0be3e6850896",
+      "ext": "http://ztha.top/TVBox/{\"site_urls\":[\"https:/ogkk.nxog.eu.org\"],\"url_key\":\"woog2\",\"threadinfo\":{\"chunksize\":228,\"threads\":16}}",
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/ogzip.jpg;md5;1099425fce70d282c43f0be3e6850896",
       "searchable": 1,
       "quickSearch": 1
     },
@@ -800,8 +800,8 @@
       "filterable": 1,
       "changeable": 1,
       "ext": "http://ztha.top/TVBox/{\"site\":[\"https:/ogkk.nxog.eu.org\"]}",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042"
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96"
     },
     {
       "key": "夸快2",
@@ -813,8 +813,8 @@
       "filterable": 1,
       "changeable": 1,
       "ext": "http://ztha.top/TVBox/{\"site\":[\"https:/woog.nxog.eu.org\"]}",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042"
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96"
     },
     {
       "key": "push_agent",
@@ -824,8 +824,8 @@
       "searchable": 0,
       "filterable": 0,
       "changeable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042"
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96"
     },
     {
       "key": "应用商店",
@@ -835,8 +835,8 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://tv.nxog.top/zm/sd?b=tv",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
       "filterable": 0
     },
     {
@@ -854,8 +854,8 @@
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
       "filterable": 0
     }
   ],
@@ -1220,7 +1220,7 @@
     "哔 哩 哔 哩"
   ],
   "exts": [],
-  "updated_at": "2026-12-30 04:59:18",
+  "updated_at": "2026-12-30 16:44:41",
   "source": {
     "id": "tinghao",
     "name": "挺好分享多仓",

@@ -8749,8 +8749,8 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://tv.nxog.top/zm/sd?b=tv",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1230/00/49e925b7aebb4078a246da8a45269a2f.png;md5;fce6ae2b1941af004b816f8854bf2042",
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
       "filterable": 0
     },
     {
@@ -19444,5 +19444,5 @@
     "m78"
   ],
   "exts": [],
-  "updated_at": "2026-12-30 04:59:18"
+  "updated_at": "2026-12-30 16:44:41"
 }
