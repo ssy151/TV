@@ -3581,8 +3581,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.4kcz.com",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db"
     },
     {
       "key": "csp_SeedHub",
@@ -3816,8 +3816,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "{\"host\":\"https://dduotv.com\",\"id\":\"WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2\",\"dev\":\"com.web.player\",\"sk\":\"WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1\",\"x_client\":\"8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a\",\"web-sign\":\"ddtvf65f3a83d8d9ad6f\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069"
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db"
     },
     {
       "key": "七新",
@@ -4038,8 +4038,8 @@
       "type": 3,
       "api": "csp_Gz360",
       "ext": "{\"site\":[\"https://sdapi.wjwyms.com\",\"https://apinew.uozvr.com\",\"https://api.w32z7vtd.com\",\"https://apinew.qksov.com\",\"https://apinew.qwepe.com\",\"https://gzapi.45366fut.com\",\"https://gzapi.n55zw7th.com\",\"https://gzapi.tt9butrf.com\",\"https://gzapi.unggfd5u.com\"]}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -4275,8 +4275,8 @@
       "quickSearch": 1,
       "ext": "{\"site\":[\"https://www.hdmoli.com\",\"https://www.hdmoli.pro\"]}",
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
       "filterable": 0
     },
     {
@@ -4503,8 +4503,8 @@
       "quickSearch": 1,
       "ext": "{\"site\":[\"https://pomo.mom\",\"https://pomo4k.mom\",\"https://www.omo1.cc\",\"https://www.omo2.cc\",\"https://www.omo3.cc\"]}",
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
       "filterable": 0
     },
     {
@@ -4716,8 +4716,8 @@
       "quickSearch": 1,
       "ext": "{\"site\":[\"https://www.xb6v.com\",\"https://www.hao6v.org\"]}",
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
       "filterable": 0
     },
     {
@@ -4932,8 +4932,8 @@
       "quickSearch": 1,
       "ext": "{\"site\":[\"https://www.dyg123.net\",\"https://www.dyg123.cc\"]}",
       "timeout": 60,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
       "filterable": 0
     },
     {
@@ -5147,8 +5147,8 @@
       "api": "csp_AnimeBashi",
       "searchable": 1,
       "quickSearch": 1,
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
       "filterable": 0
     },
     {
@@ -5362,8 +5362,8 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "{\"site\":\"https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt\",\"dataKey\":\"URTv126FWgep6QQy\",\"dataIv\":\"URTv126FWgep6QQy\",\"init\":\"initV122\",\"ua\":\"okhttp/3.10.0\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -5560,8 +5560,8 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "{\"site\":\"https://ys.vidz.asia/yz.txt\",\"dataKey\":\"29f93259f461f29c\",\"dataIv\":\"29f93259f461f29c\"}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
       "quickSearch": 1,
       "filterable": 0
     },
@@ -5761,8 +5761,8 @@
       "api": "csp_JianPian",
       "type": 3,
       "ext": "{\"site\":[\"https://www.zxfmj.com\"]}",
-      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
-      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
+      "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar;md5;37b6e35b6a4399aab1353298f85935db",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -8704,8 +8704,8 @@
       "searchable": 0,
       "changeable": 0,
       "ext": "https://tv.nxog.top/zm/sd?b=tv",
-      "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/f9e71f4d7f974e5295efb46191a7250b.jpg;md5;fce6ae2b1941af004b816f8854bf2042",
-      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/f9e71f4d7f974e5295efb46191a7250b.jpg;md5;fce6ae2b1941af004b816f8854bf2042",
+      "spider": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
+      "jar": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/img/index.jpg;md5;bb6246410dfee801115bc03d6f9a5d96",
       "filterable": 0
     },
     {
@@ -19399,5 +19399,5 @@
     "m78"
   ],
   "exts": [],
-  "updated_at": "2027-01-02 05:03:14"
+  "updated_at": "2027-01-02 16:36:49"
 }
